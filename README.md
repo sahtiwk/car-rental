@@ -1,36 +1,132 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🚗 Car Rental Website
 
-## Getting Started
+A modern, responsive **car rental web application** built using **Next.js (App Router)** and **React**. This project demonstrates a clean frontend architecture for a car rental platform, including browsing cars, managing favourites, filling booking forms, and confirming reservations.
 
-First, run the development server:
+---
+
+## ✨ Short Description
+
+This project is a **frontend-focused car rental website** showcasing real-world UI flows such as selecting cars, submitting booking details, viewing confirmation pages, and navigating static informational pages.
+
+---
+
+## 🛠️ Tech Stack
+
+* **Next.js 13+** (App Router)
+* **React**
+* **TypeScript**
+* **CSS / Global styles**
+* **Modern component-based architecture**
+
+---
+
+## 📁 Project Structure
+
+```
+car-rent-main/
+│
+├── app/                    # Next.js App Router
+│   ├── page.tsx            # Home page
+│   ├── layout.tsx          # Root layout
+│   ├── globals.css         # Global styles
+│   ├── contact/            # Contact page
+│   ├── favourites/         # Favourite cars page
+│   ├── form/               # Booking form page
+│   └── confirmation/       # Booking confirmation page
+│
+├── components/             # Reusable UI components
+│   ├── ClientUserButton.tsx
+│   ├── ConfirmationPage.tsx
+│   ├── Form.tsx
+│   ├── Hero.tsx
+│   ├── Navbar.tsx
+│   └── ...
+│
+├── public/                 # Static assets (images, icons)
+│
+├── .env.local              # Environment variables
+├── .gitignore
+└── README.md
+```
+
+---
+
+## 🚀 Features
+
+* 🏠 Home page with hero section
+* 🚘 Browse available cars
+* ❤️ Add cars to favourites
+* 📝 Booking form with user details
+* ✅ Booking confirmation screen
+* 📞 Contact page
+* 📱 Fully responsive layout
+
+---
+
+## 🌍 Live Deployment
+
+The project is deployed and publicly accessible on **Netlify**:
+
+🔗 **Live Demo:** [https://driftly.netlify.app](https://driftly.netlify.app)
+
+---
+
+## ▶️ Getting Started
+
+### 1. Install dependencies
+
+```bash
+npm install
+```
+
+### 2. Run the development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 3. Open in browser
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 🎯 Project Scope
 
-To learn more about Next.js, take a look at the following resources:
+* This project is **frontend-only** by design
+* No backend or database integration
+* API calls can be easily added later
+* Authentication is currently mocked / UI-only
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🧩 Future Improvements
 
-## Deploy on Vercel
+* Backend integration (Bookings, Users)
+* Authentication (NextAuth / Clerk)
+* Real-time car availability
+* Admin dashboard
+* Payment gateway integration
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 📌 Ideal Use Cases
+
+* Frontend portfolio project
+* UI/UX practice for real-world apps
+* Base template for a SaaS rental platform
+* College or capstone project
+
+---
+
+## 📄 License
+
+This project is for **educational and portfolio use**. Feel free to modify and extend it.
+
+---
+
+### 👨‍💻 Author
+
+Built with ❤️ as a learning-focused frontend project.
